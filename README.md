@@ -1,16 +1,93 @@
-# React + Vite
+# CodeForge Lite 🚀
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive coding practice platform designed to help users improve programming fundamentals through quizzes, debugging challenges, code-reading exercises, and organized study notes.
 
-Currently, two official plugins are available:
+## 🌟 Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+CodeForge Lite is a frontend-focused learning platform built to sharpen computer science skills in a practical and engaging way. It combines multiple learning modes into one clean interface, helping users practice consistently and track progress.
 
-## React Compiler
+## ✨ Core Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* 🔐 User Authentication (Sign up / Login)
+* 🧠 Fundamentals Quiz System
+* 🐞 Debugging Challenge Arena
+* 👀 Code Reading Practice
+* 📝 Personal Notes CRUD System
+* 📚 Structured Learning Modules
+* 🔄 Client-side Routing
+* 📱 Responsive UI Design
+* ☁️ Cloud Data Storage with Firebase
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React
+* Vite
+* JavaScript (ES6+)
+* Tailwind CSS
+* React Router
+* Firebase Authentication
+* Firebase Firestore / Realtime Database
+
+## 📂 Project Structure
+
+```txt id="cf2091"
+CodeForge/
+├── public/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── context/
+│   ├── routes/
+│   ├── firebase/
+│   ├── App.jsx
+│   └── main.jsx
+├── package.json
+└── README.md
+```
+
+## ▶️ Getting Started
+
+Clone the repository:
+
+```bash id="cf8211"
+git clone https://github.com/Manav-8/CodeForge.git
+cd CodeForge
+```
+
+Install dependencies:
+
+```bash id="cf1092"
+npm install
+```
+
+Run locally:
+
+```bash id="cf3102"
+npm run dev
+```
+
+## 🎯 Learning Goals
+
+This project was built to strengthen practical knowledge of:
+
+* React component architecture
+* State management
+* Routing in single-page apps
+* Firebase integration
+* CRUD operations
+* UI/UX structuring
+* Problem-solving workflows
+
+## 🔮 Future Improvements
+
+* Progress tracking dashboard
+* Leaderboard system
+* Difficulty levels
+* Code editor integration
+* Timed contests
+* AI hint assistant
+* Dark mode
+
+## 👨‍💻 Author
+
+Made by **Manav Saraf**
